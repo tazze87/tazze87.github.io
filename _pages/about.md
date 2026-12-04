@@ -1,7 +1,7 @@
 ---
 layout: single
 permalink: /
-title: '<h3 style="text-align:center;">Bio</h3>'
+title: '<h3 style="text-align:center; margin-top:0;">Bio</h3>'
 author_profile: true
 ---
 
@@ -14,9 +14,9 @@ author_profile: true
           I hold the <b>National Scientific Qualification (ASN)</b> as Associate Professor (Sector 13/A1).<br><br></div>
 
 <div style="text-align:left; align-items:left; font-size:14px; padding-left:40px;">
-          <b class="news-label">News:</b> <b>Nov 2026</b> New draft for "<i>Fooling Yourself: How Narratives Shape Beliefs</i>".<br>
-          <b class="news-label">News:</b> <b>Jun 2026</b> Our paper "<i>Unity Through Rivalry: How Competition Mitigates Social Dilemmas</i>" has been accepted for publication.<br>
-          <b class="news-label">News:</b> <b>Jun 2025</b> Awarded with an EIEF Grant.
+          <b class="news-label">News!</b> <b>Nov 2026</b> New draft for "<i>Fooling Yourself: How Narratives Shape Beliefs</i>".<br>
+          <b class="news-label">News!</b> <b>Jun 2026</b> Our paper "<i>Unity Through Rivalry: How Competition Mitigates Social Dilemmas</i>" has been accepted for publication.<br>
+          <b class="news-label">News!</b> <b>Jun 2025</b> Recipient of the EIEF 2025 Grant.
 </div>
 
 
