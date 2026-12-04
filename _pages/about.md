@@ -5,13 +5,18 @@ title: '<h3 style="text-align:center;">Bio</h3>'
 author_profile: true
 ---
 
+<style>
+  .news-label { color: #b45309; }                         /* light mode */
+  html[data-theme="dark"] .news-label { color: #f2b84b; }  /* dark mode */
+</style>
+
 <div style="text-align:left; align-items:left; font-size:15px; padding-left:40px;">I am a Post Doctoral Fellow in Economics at IMT School for Advanced Studies Lucca. My research is in behavioural and experimental economics.<br>
           I hold the <b>National Scientific Qualification (ASN)</b> as Associate Professor (Sector 13/A1).<br><br></div>
 
 <div style="text-align:left; align-items:left; font-size:14px; padding-left:40px;">
-          <b>News:</b> (November 2026) new draft for "<i>Fooling Yourself: How Narratives Shape Beliefs</i>".<br>
-          <b>News:</b> (June 2026) our paper "<i>Unity Through Rivalry: How Competition Mitigates Social Dilemmas</i>" has been accepted for publication.<br>
-          <b>News:</b> (June 2025) EIEF Grant for the project "<i>Preferences or Strain? An Experimental Measure of Complexity Costs</i>"<br>
+          <b class="news-label">News:</b> <b>Nov 2026</b> New draft for "<i>Fooling Yourself: How Narratives Shape Beliefs</i>".<br>
+          <b class="news-label">News:</b> <b>Jun 2026</b> Our paper "<i>Unity Through Rivalry: How Competition Mitigates Social Dilemmas</i>" has been accepted for publication.<br>
+          <b class="news-label">News:</b> <b>Jun 2025</b> Awarded with an EIEF Grant.
 </div>
 
 
