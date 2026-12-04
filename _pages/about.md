@@ -8,7 +8,7 @@ author_profile: true
 <div style="text-align:left; align-items:left; font-size:15px;">I am a Post Doctoral Fellow in Economics at IMT School for Advanced Studies Lucca. My research is in behavioural and experimental economics.<br>
           I hold the <b>National Scientific Qualification (ASN)</b> as Associate Professor (Sector 13/A1).<br><br>
 
-          <b>News:</b> 2025 EIEF Grant for the project "<i>Preferences or Strain? An Experimental Measure of Complexity Costs<i/>"<br>
+          <b>News:</b> 2025 EIEF Grant for the project "<i>Preferences or Strain? An Experimental Measure of Complexity Costs</i>"<br>
 
 
 </div>
