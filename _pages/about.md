@@ -8,10 +8,9 @@ author_profile: true
 <div style="text-align:left; align-items:left; font-size:15px; padding-left:40px;">I am a Post Doctoral Fellow in Economics at IMT School for Advanced Studies Lucca. My research is in behavioural and experimental economics.<br>
           I hold the <b>National Scientific Qualification (ASN)</b> as Associate Professor (Sector 13/A1).<br><br>
 
-          <b>News:</b> (November 2026) presenting at European Winter Meeting of the Econometric Society.<br>
+ 
           <b>News:</b> (November 2026) new draft for "<i>Fooling Yourself: How Narratives Shape Beliefs</i>".<br>
           <b>News:</b> (June 2026) our paper "<i>Unity Through Rivalry: How Competition Mitigates Social Dilemmas</i>" has been accepted for publication.<br>
-          <b>News:</b> (March 2026) visiting at Prague School for Economics and Business.<br>
           <b>News:</b> (June 2025) EIEF Grant for the project "<i>Preferences or Strain? An Experimental Measure of Complexity Costs</i>"<br>
 </div>
 
