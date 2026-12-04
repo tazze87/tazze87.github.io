@@ -8,6 +8,7 @@ author_profile: true
 <style>
   .news-label { color: #b45309; }                         /* light mode */
   html[data-theme="dark"] .news-label { color: #f2b84b; }  /* dark mode */
+  .page__title:empty { display: none; }
 </style>
 
 <div style="text-align:left; align-items:left; font-size:15px; padding-left:40px;">I am a Post Doctoral Fellow in Economics at IMT School for Advanced Studies Lucca. My research is in behavioural and experimental economics.<br>
