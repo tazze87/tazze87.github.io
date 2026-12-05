@@ -1,9 +1,10 @@
 ---
 layout: single
 permalink: /
-title: '<h3 style="text-align:center; margin-top:0;">Bio</h3>'
 author_profile: true
 ---
+
+<h3 style="text-align:center; margin-top:0;">Bio</h3>
 
 <style>
   .news-label { color: #b45309; }                         /* light mode */
