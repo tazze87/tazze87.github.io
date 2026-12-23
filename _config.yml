@@ -23,7 +23,7 @@ repository               : "tazze87/tazze87.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "portrait_wide_crop.jpg"
+  avatar           : "portrait_square.jpg"
   name             : "Andrea Albertazzi"
   pronouns         : # example: "she/her"  
   bio              : "Economist"
