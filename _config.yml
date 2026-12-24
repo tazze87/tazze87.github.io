@@ -162,7 +162,6 @@ analytics:
 # Reading Files
 include:
   - .htaccess
-  - _pages
   - files
 exclude:
   - "*.sublime-project"
@@ -191,6 +190,15 @@ exclude:
   - README
   - tmp
   - vendor
+  # Template leftovers that should not be published on the website
+  - CONTRIBUTING.md
+  - docker-compose.yaml
+  - markdown_generator
+  - scripts
+  - talkmap
+  - talkmap.py
+  - talkmap.ipynb
+  - talkmap_out.ipynb
 keep_files:
   - .git
   - .svn
@@ -289,25 +297,15 @@ defaults:
       layout: talk
       author_profile: true
       share: true
-
-# Unpublish every page under _pages by default
-defaults:
+  # Data documentation: keep it downloadable but out of the sitemap
   - scope:
-      path: "_pages"
-      type: pages
+      path: "files/dataAPV_welfare"
     values:
-      published: false
       sitemap: false
 
-  - scope:
-      path: "_pages/about.md"   # <- use your actual home file path
-      type: pages
-    values:
-      published: true
-      sitemap: true
-      layout: single
-      author_profile: true
-      permalink: "/"
+# The home page (about.md) and 404.md are in the main folder.
+# Everything in _pages is NOT published, because "_pages" is not in the
+# "include" list above. To publish one of those pages, move it to the main folder.
 
 # Sass/SCSS
 sass:

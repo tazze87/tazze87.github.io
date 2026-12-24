@@ -2,6 +2,8 @@
 layout: default
 title: "Video"
 permalink: /video.html
+sitemap: false
+robots: noindex
 ---
 
 <div class="page-content" style="max-width: 900px; margin: 2rem auto;">
@@ -24,24 +26,35 @@ permalink: /video.html
 
 <script>
   (function () {
-    const params = new URLSearchParams(window.location.search);
-    const src = params.get('src');
-    const title = params.get('title');
+    /* Keep comments in this style: the theme puts the page on one line, so double-slash comments break it. */
+    /* Only these videos can be played on this page, with these titles. */
+    /* When you add a new video, add one line here (file path: title). */
+    /* Anything else in the link is ignored, so nobody can show another */
+    /* video or put their own words on this page under your name. */
+    const VIDEOS = {
+      '/files/The_Meritocracy_Puzzle.mp4': 'Personal Relative Position and Belief in Meritocracy',
+      '/files/Taming_the_Tap.mp4': 'Beyond The Margin: Targeted Conservation and Household Water Demand',
+      '/files/How_Narratives_Shape_Beliefs.mp4': 'Fooling Yourself',
+      '/files/The_Enemy_of_My_Enemy.mp4': 'Unity Through Rivalry',
+      '/files/Inequality_Social_Trust.mp4': 'Income Inequality and Social Trust',
+      '/files/The_Competition_Paradox.mp4': 'Welfare and Competition in Expert Advice Markets',
+      '/files/Cheaters_Is_Honesty_a_Stable_Trait.mp4': 'Individual Cheating in the Lab: A New Measure and External Validity',
+      '/files/Testing__Wisdom_of_Crowd_.mp4': 'Benchmarking Information Aggregation in Experimental Markets'
+    };
 
-    if (title) {
-      document.getElementById('video-title').textContent = decodeURIComponent(title);
-    } else {
-      document.getElementById('video-title').textContent = 'Video';
-    }
+    const src = new URLSearchParams(window.location.search).get('src');
+    const titleEl = document.getElementById('video-title');
+    const video = document.getElementById('videoPlayer');
 
-    if (src) {
-      const video = document.getElementById('videoPlayer');
+    if (src && Object.prototype.hasOwnProperty.call(VIDEOS, src)) {
+      titleEl.textContent = VIDEOS[src];
       const source = document.createElement('source');
       source.src = src;
       source.type = 'video/mp4';
       video.appendChild(source);
     } else {
-      document.getElementById('videoPlayer').style.display = 'none';
+      titleEl.textContent = 'Video';
+      video.style.display = 'none';
       document.getElementById('fallback-text').style.display = 'block';
     }
   })();

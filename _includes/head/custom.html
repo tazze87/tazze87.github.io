@@ -2,6 +2,9 @@
 
 <!-- start custom head snippets -->
 
+<!-- Keep a page out of search results: add "robots: noindex" to its front matter -->
+{% if page.robots %}<meta name="robots" content="{{ page.robots }}">{% endif %}
+
 <!-- Support for Academicons -->
 <link rel="stylesheet" href="{{ base_path }}/assets/css/academicons.css"/>
 
